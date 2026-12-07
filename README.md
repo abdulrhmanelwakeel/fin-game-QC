@@ -30,7 +30,7 @@ was organized around the SRS epics:
 6. **Leaderboard** — global ranking, top 10, personal rank, real-time updates, admin view
 7. **Admin Dashboard** — admin auth, user/content/quiz/simulator management, leaderboard monitoring
 
-Full requirements are in [`docs/Fin-Game_SRS_V1_0.pdf`](docs/Fin-Game_SRS_V1_0.pdf).
+The requirements specification belongs to the client and is not published here; test cases reference requirement IDs only.
 
 ---
 
@@ -96,23 +96,20 @@ A GitHub-readable defect list — with descriptions for the top issues — is in
 ## Repository structure
 
 ```
-fin-game-qa/
+fin-game-QC/
 ├── README.md                        ← you are here
 ├── test-cases/
 │   └── FinGame_Test_Cases.xlsx      ← 1,536 cases: execution, retesting & regression tracking
 ├── bug-reports/
 │   └── FinGame_Bug_Report.xlsx      ← full defect log (stage, label, status, sprint, dates)
-├── reports/
-│   └── bug-report-summary.md        ← defect list rendered for GitHub
-└── docs/
-    └── Fin-Game_SRS_V1_0.pdf        ← software requirements specification (context)
+└── reports/
+    └── bug-report-summary.md        ← defect list rendered for GitHub
 ```
 
 ## How to read this repo
 
 1. Start with the **[defect summary](reports/bug-report-summary.md)** — it renders directly here on GitHub.
 2. Open **`test-cases/`** for the full test design and execution results (download to view in Excel).
-3. Use **`docs/Fin-Game_SRS_V1_0.pdf`** to see the requirements each case was written against.
 
 ## Tools & environment
 
